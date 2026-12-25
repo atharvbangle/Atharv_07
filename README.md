@@ -1,7 +1,5 @@
 # 🧠 Internal Policy Q&A Chatbot  
 
-![Project Banner](banner.png)  
-
 [![HTML](https://img.shields.io/badge/Frontend-HTML-orange?logo=html5&logoColor=white)]()  
 [![TailwindCSS](https://img.shields.io/badge/Styling-TailwindCSS-38B2AC?logo=tailwindcss&logoColor=white)]()  
 [![JavaScript](https://img.shields.io/badge/Logic-JavaScript-F7DF1E?logo=javascript&logoColor=black)]()  
